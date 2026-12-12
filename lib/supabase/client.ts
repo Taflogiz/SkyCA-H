@@ -1,4 +1,3 @@
-
 import { createBrowserClient } from "@supabase/ssr";
 
 export function createClient() {
@@ -7,9 +6,7 @@ export function createClient() {
     process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
   if (!supabaseUrl || !supabaseKey) {
-    throw new Error(
-      "SkyCA$H Supabase configuration is missing."
-    );
+    throw new Error("SkyCA$H Supabase configuration is missing.");
   }
 
   return createBrowserClient(supabaseUrl, supabaseKey);
