@@ -1,0 +1,12 @@
+
+{
+  "name": "SkyCA$H",
+  "short_name": "SkyCA$H",
+  "description": "Zimbabwe Digital Finance",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#080d19",
+  "orientation": "portrait",
+  "icons": []
+}
